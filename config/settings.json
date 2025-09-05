@@ -1,0 +1,94 @@
+{
+  "ui": {
+    "window_width": 800,
+    "window_height": 700,
+    "default_audience": "Público Médico",
+    "auto_validate": true
+  },
+  "files": {
+    "last_save_location": "",
+    "auto_open_files": true
+  },
+  "gemini": {
+    "api_key": "",
+    "timeout": 60000,
+    "max_retries": 3,
+    "enabled": true
+  },
+  "processing": {
+    "enable_llm_analysis": true,
+    "auto_approve_simple": false,
+    "max_slides_per_section": 5
+  },
+  "templates": {
+    "medico": {
+      "name": "Público Médico - Profissional",
+      "colors": {
+        "primary": "#1f3a5f",
+        "secondary": "#2c3e50",
+        "background": "#ffffff",
+        "text": "#2c3e50",
+        "accent": "#3498db"
+      },
+      "fonts": {
+        "title": {
+          "family": "Calibri Light",
+          "size": 28,
+          "bold": true
+        },
+        "header": {
+          "family": "Calibri",
+          "size": 24,
+          "bold": true
+        },
+        "body": {
+          "family": "Calibri", 
+          "size": 20,
+          "bold": false
+        }
+      }
+    },
+    "leigo": {
+      "name": "Público Leigo - Acessível",
+      "colors": {
+        "primary": "#27ae60",
+        "secondary": "#3498db", 
+        "background": "#f8f9fa",
+        "text": "#2c3e50",
+        "accent": "#e74c3c"
+      },
+      "fonts": {
+        "title": {
+          "family": "Segoe UI",
+          "size": 26,
+          "bold": false
+        },
+        "header": {
+          "family": "Segoe UI",
+          "size": 22,
+          "bold": true
+        },
+        "body": {
+          "family": "Segoe UI",
+          "size": 22,
+          "bold": false
+        }
+      }
+    }
+  },
+  "logging": {
+    "level": "INFO",
+    "log_to_file": true,
+    "max_log_size_mb": 10,
+    "backup_count": 3
+  },
+  "presentation": {
+    "max_slides_per_file": 100,
+    "auto_divide_large": true,
+    "include_slide_numbers": true,
+    "doctor_info": {
+      "name": "Dr. Alain Dutra",
+      "specialty": "Urologia / Medicina Funcional"
+    }
+  }
+}

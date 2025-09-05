@@ -1,0 +1,214 @@
+{
+  "template_version": "1.0",
+  "medico": {
+    "id": "medico",
+    "name": "Público Médico - Profissional",
+    "description": "Design profissional para apresentações médicas e congressos",
+    "slide_title": {
+      "doctor_name": "Dr. Alain Dutra",
+      "specialty": "Urologia / Medicina Funcional",
+      "subtitle": ""
+    },
+    "colors": {
+      "primary": "#1f3a5f",
+      "secondary": "#2c3e50", 
+      "background": "#ffffff",
+      "text": "#2c3e50",
+      "accent": "#3498db",
+      "border": "#bdc3c7",
+      "success": "#27ae60",
+      "warning": "#f39c12",
+      "error": "#e74c3c"
+    },
+    "fonts": {
+      "title": {
+        "family": "Calibri Light",
+        "size": 28,
+        "bold": true,
+        "color": "#1f3a5f"
+      },
+      "header": {
+        "family": "Calibri",
+        "size": 24,
+        "bold": true,
+        "color": "#1f3a5f"
+      },
+      "body": {
+        "family": "Calibri",
+        "size": 20,
+        "bold": false,
+        "color": "#2c3e50"
+      },
+      "emphasis": {
+        "family": "Calibri",
+        "size": 20,
+        "bold": true,
+        "color": "#1f3a5f"
+      },
+      "caption": {
+        "family": "Calibri",
+        "size": 14,
+        "bold": false,
+        "color": "#7f8c8d"
+      }
+    },
+    "layout": {
+      "margins": {
+        "top": 40,
+        "bottom": 40,
+        "left": 60,
+        "right": 60
+      },
+      "spacing": 12,
+      "bullet_style": "circle",
+      "header_alignment": "left",
+      "image_alignment": "center"
+    },
+    "slide_layouts": {
+      "title_slide": {
+        "background_color": "#ffffff",
+        "title_position": "center",
+        "subtitle_position": "center"
+      },
+      "content_slide": {
+        "background_color": "#ffffff",
+        "header_position": "top",
+        "content_alignment": "left"
+      },
+      "image_slide": {
+        "background_color": "#ffffff",
+        "image_max_width": 600,
+        "image_max_height": 400
+      },
+      "references_slide": {
+        "background_color": "#ffffff",
+        "font_size": 16,
+        "line_spacing": 1.2
+      }
+    }
+  },
+  "leigo": {
+    "id": "leigo",
+    "name": "Público Leigo - Acessível",
+    "description": "Design amigável para educação de pacientes",
+    "slide_title": {
+      "doctor_name": "Dr. Alain Dutra",
+      "specialty": "Urologia / Medicina Funcional",
+      "subtitle": "Informações para Pacientes"
+    },
+    "colors": {
+      "primary": "#27ae60",
+      "secondary": "#3498db",
+      "background": "#f8f9fa",
+      "text": "#2c3e50",
+      "accent": "#e74c3c",
+      "border": "#d5f4e6",
+      "success": "#27ae60",
+      "warning": "#f39c12",
+      "error": "#e74c3c"
+    },
+    "fonts": {
+      "title": {
+        "family": "Segoe UI",
+        "size": 26,
+        "bold": false,
+        "color": "#27ae60"
+      },
+      "header": {
+        "family": "Segoe UI",
+        "size": 22,
+        "bold": true,
+        "color": "#27ae60"
+      },
+      "body": {
+        "family": "Segoe UI",
+        "size": 22,
+        "bold": false,
+        "color": "#2c3e50"
+      },
+      "emphasis": {
+        "family": "Segoe UI",
+        "size": 22,
+        "bold": true,
+        "color": "#27ae60"
+      },
+      "caption": {
+        "family": "Segoe UI",
+        "size": 16,
+        "bold": false,
+        "color": "#7f8c8d"
+      }
+    },
+    "layout": {
+      "margins": {
+        "top": 50,
+        "bottom": 50,
+        "left": 70,
+        "right": 70
+      },
+      "spacing": 15,
+      "bullet_style": "icon",
+      "header_alignment": "center",
+      "image_alignment": "center"
+    },
+    "slide_layouts": {
+      "title_slide": {
+        "background_color": "#f8f9fa",
+        "title_position": "center",
+        "subtitle_position": "center"
+      },
+      "content_slide": {
+        "background_color": "#f8f9fa",
+        "header_position": "top",
+        "content_alignment": "left"
+      },
+      "image_slide": {
+        "background_color": "#f8f9fa",
+        "image_max_width": 550,
+        "image_max_height": 350
+      },
+      "references_slide": {
+        "background_color": "#f8f9fa",
+        "font_size": 18,
+        "line_spacing": 1.4
+      }
+    }
+  },
+  "common": {
+    "slide_dimensions": {
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "16:9"
+    },
+    "image_placeholders": {
+      "default_width": 600,
+      "default_height": 338,
+      "border_style": "dashed",
+      "border_color": "#bdc3c7",
+      "background_color": "#ecf0f1"
+    },
+    "transitions": {
+      "enabled": false,
+      "type": "fade",
+      "duration": 0.5
+    },
+    "footer": {
+      "enabled": false,
+      "text": "",
+      "font_size": 10,
+      "color": "#7f8c8d"
+    }
+  },
+  "validation": {
+    "required_sections": [
+      "introdução",
+      "desenvolvimento",
+      "conclus",
+      "referência"
+    ],
+    "max_bullets_per_slide": 7,
+    "max_characters_per_bullet": 100,
+    "image_formats": ["jpg", "jpeg", "png", "gif", "bmp"],
+    "max_image_size_mb": 10
+  }
+}

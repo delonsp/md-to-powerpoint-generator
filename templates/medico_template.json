@@ -1,0 +1,120 @@
+{
+    "id": "medico_profissional",
+    "name": "Público Médico - Profissional",
+    "description": "Template profissional para apresentações médicas com visual sóbrio e científico",
+    "colors": {
+        "primary": "#1f3a5f",
+        "secondary": "#2c3e50",
+        "background": "#ffffff",
+        "text": "#2c3e50",
+        "accent": "#3498db",
+        "border": "#bdc3c7",
+        "success": "#27ae60",
+        "warning": "#f39c12",
+        "error": "#e74c3c"
+    },
+    "fonts": {
+        "title": {
+            "family": "Calibri",
+            "size": 32,
+            "bold": true,
+            "italic": false,
+            "color": "#1f3a5f"
+        },
+        "header": {
+            "family": "Calibri",
+            "size": 26,
+            "bold": true,
+            "italic": false,
+            "color": "#1f3a5f"
+        },
+        "body": {
+            "family": "Calibri",
+            "size": 20,
+            "bold": false,
+            "italic": false,
+            "color": "#2c3e50"
+        },
+        "emphasis": {
+            "family": "Calibri",
+            "size": 20,
+            "bold": true,
+            "italic": false,
+            "color": "#1f3a5f"
+        },
+        "caption": {
+            "family": "Calibri",
+            "size": 14,
+            "bold": false,
+            "italic": true,
+            "color": "#7f8c8d"
+        }
+    },
+    "layout": {
+        "margins": {
+            "top": 50,
+            "bottom": 50,
+            "left": 80,
+            "right": 80
+        },
+        "spacing": 12,
+        "bullet_style": "circle",
+        "header_alignment": "left",
+        "image_alignment": "center"
+    },
+    "slide_title": {
+        "doctor_name": "Dr. Alain Dutra",
+        "specialty": "Urologia / Medicina Funcional",
+        "subtitle": "CRM-DF 20296"
+    },
+    "slide_layouts": {
+        "title_slide": {
+            "background_color": "#ffffff",
+            "title_position": "center",
+            "subtitle_position": "center",
+            "header_position": "top",
+            "content_alignment": "center",
+            "image_max_width": 600,
+            "image_max_height": 400,
+            "font_size": 24,
+            "line_spacing": 1.3
+        },
+        "content_slide": {
+            "background_color": "#ffffff",
+            "title_position": "left",
+            "subtitle_position": "left",
+            "header_position": "top",
+            "content_alignment": "left",
+            "image_max_width": 700,
+            "image_max_height": 450,
+            "font_size": 20,
+            "line_spacing": 1.2
+        },
+        "image_slide": {
+            "background_color": "#ffffff",
+            "title_position": "left",
+            "subtitle_position": "left",
+            "header_position": "top",
+            "content_alignment": "center",
+            "image_max_width": 800,
+            "image_max_height": 500,
+            "font_size": 18,
+            "line_spacing": 1.2
+        },
+        "references_slide": {
+            "background_color": "#ffffff",
+            "title_position": "left",
+            "subtitle_position": "left",
+            "header_position": "top",
+            "content_alignment": "left",
+            "image_max_width": 600,
+            "image_max_height": 400,
+            "font_size": 16,
+            "line_spacing": 1.1
+        }
+    },
+    "slide_dimensions": {
+        "width": 1920,
+        "height": 1080
+    }
+}
